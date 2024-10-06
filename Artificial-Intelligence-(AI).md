@@ -16,7 +16,7 @@ This folder contains comprehensive information and resources related to Artifici
 
 **Tutorials and Code Examples:** Practical guides and code snippets to help you get started with AI projects.
 
-# **Purpose:**
+# **Purpose**
 
 **Education:** Provide a valuable resource for learning about AI and its potential.
 
@@ -24,6 +24,6 @@ This folder contains comprehensive information and resources related to Artifici
 
 **Project Development:** Serve as a foundation for building AI-powered applications.
 
-# **Contributions:**
+# **Contributions**
 
 We appreciate your contributions to this folder! Please feel free to share your AI thoughts, add new content, or enhance already-existing materials. Together, let's create an extensive and educational resource.
