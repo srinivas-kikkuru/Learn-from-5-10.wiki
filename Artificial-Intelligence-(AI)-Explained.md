@@ -19,7 +19,7 @@ While AI is very powerful, it's important to remember that it can also have prob
 
 **Bias:** AI can sometimes be unfair or biased.
 
-**Errors: ** AI can make mistakes.
+**Errors:** AI can make mistakes.
 
 **Privacy:** AI can sometimes be a privacy risk.
 
@@ -28,7 +28,7 @@ To make sure AI is used safely and fairly, we need to follow certain principles:
 
 **Fairness:** AI should treat everyone equally.
 
-**Safety: ** AI should be safe and reliable.
+**Safety:** AI should be safe and reliable.
 
 **Privacy:** AI should protect people's privacy.
 
@@ -36,7 +36,7 @@ To make sure AI is used safely and fairly, we need to follow certain principles:
 
 **Transparency:** People should understand how AI works.
 
-**Accountability: ** People should be responsible for how AI is used.
+**Accountability:** People should be responsible for how AI is used.
 
 # **Let's break it down even further**
 
