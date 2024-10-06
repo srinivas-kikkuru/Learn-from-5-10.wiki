@@ -7,8 +7,11 @@ AI uses a special kind of computer programming called machine learning. This mea
 # **Different kinds of AI**
 
 **Computer Vision:** This is like a computer's eyes. It helps computers see and understand pictures and videos.
+
 **Natural Language Processing (NLP):** This is like a computer's ears and mouth. It helps computers understand and respond to human language.
+
 **Document Intelligence:** This helps computers understand and organize documents, like contracts or reports.
+
 **Generative AI:** This is like a computer's creativity. It can create new things, like stories, poems, or even art.
 
 # **Challenges and risks of AI**
