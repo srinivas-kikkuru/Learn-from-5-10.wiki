@@ -1,6 +1,6 @@
 This folder contains comprehensive information and resources related to Artificial Intelligence (AI). It serves as a centralized hub for understanding AI concepts, applications, and best practices.
 
-#Key contents:
+#**Key contents:**
 
 **Introduction to AI:** Basic definitions, history, and key concepts of AI.
 
@@ -16,7 +16,7 @@ This folder contains comprehensive information and resources related to Artifici
 
 **Tutorials and Code Examples:** Practical guides and code snippets to help you get started with AI projects.
 
-# ** Purpose:**
+# **Purpose:**
 
 **Education:** Provide a valuable resource for learning about AI and its potential.
 
